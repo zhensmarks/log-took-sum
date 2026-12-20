@@ -1,4 +1,0 @@
-2026-01-01T21:27:42Z WARN service=db user=u40868 took=007ms
-2026-01-01T21:27:44Z took=123456789012345678901234567890ms ERROR service=billing
-2026-01-01T21:27:44Z ERROR service=api retries=7 mytook=25ms
-took=0ms 2026-01-01T21:27:47Z TRACE service=billing
